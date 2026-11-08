@@ -29,6 +29,363 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "a-little-taller-a-lot-less-graceful",
+  "title": "A Little Taller, a Lot Less Graceful",
+  "excerpt": "What stilt walking and AcroYoga taught me about friendship, trust, and the joy of looking ridiculous.",
+  "date": "November 8, 2026",
+  "category": "Adventures",
+  "readTime": "6 min read",
+  "image": "/images/stilt-walking-acroyoga.webp",
+  "imageAlt": "Kippy raises both arms while walking on stilts in a colorful costume, beside the title Five Things Stilt Walking and AcroYoga Taught Me.",
+  "imagePortrait": true,
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "In 1997, I made a promise to myself to learn one new sport every year. By 2014, I'd been at it for seventeen years. I'd climbed mountains, explored caves, surfed waves, and hung upside down from aerial silks."
+    },
+    {
+      "type": "paragraph",
+      "text": "You might think that after all those adventures, I'd have developed a certain amount of dignity."
+    },
+    {
+      "type": "paragraph",
+      "text": "Apparently not."
+    },
+    {
+      "type": "paragraph",
+      "text": "That year, I decided to try stilt walking and AcroYoga. One involved strapping long metal poles to my legs and walking around several feet taller than everyone else. The other involved balancing on someone else's feet while suspended in the air."
+    },
+    {
+      "type": "paragraph",
+      "text": "What could possibly go wrong?"
+    },
+    {
+      "type": "paragraph",
+      "text": "As it turned out, plenty. But I also discovered something I hadn't expected: these two rather ridiculous activities had a surprising amount to teach me about life."
+    },
+    {
+      "type": "heading",
+      "text": "1. Sometimes a change in perspective changes everything."
+    },
+    {
+      "type": "paragraph",
+      "text": "My first discovery about walking on stilts was that being tall has some wonderful advantages."
+    },
+    {
+      "type": "paragraph",
+      "text": "For one thing, I could finally reach the spiderwebs in the corners of my ceiling. No ladder required."
+    },
+    {
+      "type": "paragraph",
+      "text": "I considered this an excellent return on my investment."
+    },
+    {
+      "type": "paragraph",
+      "text": "But walking around several feet above everyone else was also a strange experience. Suddenly, I was looking down at people who had always been taller than me. The world looked different. Ordinary surroundings became unfamiliar simply because I was seeing them from another angle."
+    },
+    {
+      "type": "paragraph",
+      "text": "It reminded me how easily we get stuck in our own perspective."
+    },
+    {
+      "type": "paragraph",
+      "text": "We become accustomed to seeing ourselves, our abilities, and our limitations in a certain way. Eventually, we stop questioning whether there might be another way to look at things."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes it takes something as silly as a pair of stilts to shake that up."
+    },
+    {
+      "type": "paragraph",
+      "text": "And sometimes the best way to see things differently is simply to try something you've never done before."
+    },
+    {
+      "type": "heading",
+      "text": "2. Don't be afraid to stand out."
+    },
+    {
+      "type": "paragraph",
+      "text": "Once I became reasonably competent on stilts, I started walking in parades with friends."
+    },
+    {
+      "type": "paragraph",
+      "text": "Now, if you're the type of person who likes to blend into a crowd, I would strongly advise against this activity."
+    },
+    {
+      "type": "paragraph",
+      "text": "Imagine being several feet taller than everyone else, wearing a ridiculous costume, and walking down a street lined with hundreds of complete strangers."
+    },
+    {
+      "type": "paragraph",
+      "text": "People point. They cheer. They laugh. They take pictures."
+    },
+    {
+      "type": "paragraph",
+      "text": "I felt like I'd wandered onto the red carpet, except instead of a designer gown, I was wearing enormous striped pants and trying not to fall on my face."
+    },
+    {
+      "type": "paragraph",
+      "text": "I must be in hundreds of Instagram posts belonging to people I've never met."
+    },
+    {
+      "type": "paragraph",
+      "text": "And I loved it."
+    },
+    {
+      "type": "paragraph",
+      "text": "Somewhere along the way, I stopped thinking about how foolish I might look and started enjoying how much fun everyone was having."
+    },
+    {
+      "type": "paragraph",
+      "text": "When I was younger, I worried far too much about what people thought of me. I wanted to fit in, look capable, and avoid embarrassing myself."
+    },
+    {
+      "type": "paragraph",
+      "text": "But there I was, towering over a crowd in a ridiculous outfit, having an absolutely wonderful time."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wish I'd learned that lesson sooner."
+    },
+    {
+      "type": "quote",
+      "text": "Life gets a lot more interesting when you stop worrying about who's watching."
+    },
+    {
+      "type": "heading",
+      "text": "3. Trust is a wonderful thing. Especially when you're upside down."
+    },
+    {
+      "type": "paragraph",
+      "text": "AcroYoga introduced an entirely different set of challenges."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unlike traditional yoga, where you generally have only yourself to blame when you topple over, AcroYoga requires another human being."
+    },
+    {
+      "type": "paragraph",
+      "text": "One person lies on the ground and uses their feet and hands to support the other, who balances in a variety of positions above them."
+    },
+    {
+      "type": "paragraph",
+      "text": "The first time I tried it, I was amazed by how much coordination and communication it required."
+    },
+    {
+      "type": "paragraph",
+      "text": "You can't simply muscle your way through a pose. You have to listen, make adjustments, and trust the person holding you."
+    },
+    {
+      "type": "paragraph",
+      "text": "Which is easier said than done when your head is pointing toward the floor and your entire body weight is resting on someone's feet."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes I flew. Sometimes I based. Sometimes I spotted."
+    },
+    {
+      "type": "paragraph",
+      "text": "And sometimes we all ended up in a heap on the mat."
+    },
+    {
+      "type": "paragraph",
+      "text": "I was accustomed to sports where my success depended largely on my own effort. If I fell while rock climbing or wiped out surfing, I could usually trace the problem back to something I'd done."
+    },
+    {
+      "type": "paragraph",
+      "text": "AcroYoga was different."
+    },
+    {
+      "type": "paragraph",
+      "text": "I couldn't do it alone."
+    },
+    {
+      "type": "paragraph",
+      "text": "I had to trust someone else, and that person had to trust me."
+    },
+    {
+      "type": "paragraph",
+      "text": "As someone who has spent much of her life wanting to be in control, this was a useful lesson."
+    },
+    {
+      "type": "paragraph",
+      "text": "I began to appreciate that relying on someone else wasn't a weakness. It was part of what made the experience possible."
+    },
+    {
+      "type": "paragraph",
+      "text": "And when we finally managed a difficult pose, the accomplishment belonged to both of us."
+    },
+    {
+      "type": "heading",
+      "text": "4. Perfect moments are wonderful. Imperfect ones make the best stories."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wish I could tell you that I was a natural at both sports."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wasn't."
+    },
+    {
+      "type": "paragraph",
+      "text": "Stilt walking required learning to balance on what felt like two very long, unforgiving toothpicks. AcroYoga demanded strength, flexibility, coordination, and a willingness to put your body in positions it had never considered before."
+    },
+    {
+      "type": "paragraph",
+      "text": "We made up combinations, crashed into the grass, and laughed ourselves silly."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes we managed a beautiful pose. Other times we looked like a group of people trying to assemble a piece of furniture without instructions."
+    },
+    {
+      "type": "paragraph",
+      "text": "But here's what's interesting."
+    },
+    {
+      "type": "paragraph",
+      "text": "When I think back on that year, I don't remember the perfect performances nearly as vividly as I remember the laughter."
+    },
+    {
+      "type": "paragraph",
+      "text": "I remember the absurdity of our attempts, the moments when everything went wrong, and the friends who were right there making fools of themselves with me."
+    },
+    {
+      "type": "paragraph",
+      "text": "I spent years believing that getting better at something was the reward for practicing."
+    },
+    {
+      "type": "paragraph",
+      "text": "And certainly, improving a skill feels wonderful."
+    },
+    {
+      "type": "paragraph",
+      "text": "But I was beginning to understand that the process itself could be just as rewarding."
+    },
+    {
+      "type": "paragraph",
+      "text": "I didn't have to master every sport. I didn't even have to be particularly good."
+    },
+    {
+      "type": "paragraph",
+      "text": "I just had to enjoy learning it."
+    },
+    {
+      "type": "paragraph",
+      "text": "That's a rather liberating realization, especially for someone who keeps insisting on trying new things long after most people have settled into activities they're already comfortable doing."
+    },
+    {
+      "type": "heading",
+      "text": "5. Beauty fades, but connection doesn't."
+    },
+    {
+      "type": "paragraph",
+      "text": "By 2014, I was fifty-four years old."
+    },
+    {
+      "type": "paragraph",
+      "text": "I'd already been diagnosed with muscular dystrophy, and although I was still physically active, I knew my body wasn't going to remain the same forever."
+    },
+    {
+      "type": "paragraph",
+      "text": "Neither was anyone else's."
+    },
+    {
+      "type": "paragraph",
+      "text": "That knowledge had begun to change the way I thought about my adventures."
+    },
+    {
+      "type": "paragraph",
+      "text": "When I started learning new sports in my thirties, much of the excitement came from discovering what my body could do. Could I climb that mountain? Learn to surf? Run a marathon?"
+    },
+    {
+      "type": "paragraph",
+      "text": "But as the years passed, I began to realize that the people I met along the way were becoming just as important as the sports themselves."
+    },
+    {
+      "type": "paragraph",
+      "text": "The friends who joined me in parades. The people who supported me in AcroYoga. The laughter afterward when we compared bruises and relived our spectacular failures."
+    },
+    {
+      "type": "paragraph",
+      "text": "Those relationships were what stayed with me."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wasn't going to become more beautiful, stronger, or more graceful with age. Quite the opposite, most likely."
+    },
+    {
+      "type": "paragraph",
+      "text": "But I could continue making friends, sharing experiences, learning things, and finding reasons to laugh."
+    },
+    {
+      "type": "paragraph",
+      "text": "And that was something my diagnosis couldn't take away from me."
+    },
+    {
+      "type": "paragraph",
+      "text": "I began to see that the value of these adventures wasn't measured by how well I performed."
+    },
+    {
+      "type": "paragraph",
+      "text": "It was measured by how much they expanded my world."
+    },
+    {
+      "type": "heading",
+      "text": "Still a beginner"
+    },
+    {
+      "type": "paragraph",
+      "text": "Looking back, I find it amusing that two of the silliest sports I attempted taught me some of the lessons I value most."
+    },
+    {
+      "type": "paragraph",
+      "text": "Stilt walking reminded me that changing my perspective can change how I see the world."
+    },
+    {
+      "type": "paragraph",
+      "text": "AcroYoga taught me that trust and cooperation can take me places I couldn't reach alone."
+    },
+    {
+      "type": "paragraph",
+      "text": "And both reminded me that laughter, friendship, and the willingness to look ridiculous are wonderful ingredients for a happy life."
+    },
+    {
+      "type": "paragraph",
+      "text": "I still enjoy accomplishing something difficult. I still get a thrill when I finally master a new skill."
+    },
+    {
+      "type": "paragraph",
+      "text": "But I've also learned not to confuse accomplishment with happiness."
+    },
+    {
+      "type": "paragraph",
+      "text": "They aren't the same thing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Some of the happiest moments of my life have happened when I was thoroughly incompetent at whatever I was attempting."
+    },
+    {
+      "type": "paragraph",
+      "text": "And I suspect there will be plenty more of those moments ahead."
+    },
+    {
+      "type": "quote",
+      "text": "I can't control everything that happens to my body as I age. But I can keep choosing experiences that make my world bigger instead of smaller."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even if that occasionally means falling flat on my ass."
+    },
+    {
+      "type": "paragraph",
+      "text": "*Christine “Kippy” Hoene is the author of The Whistler's Daughter, a memoir about twenty-eight years of trying new sports, living with muscular dystrophy, and discovering the unexpected rewards of always being a beginner.*"
+    }
+  ]
+},
+{
   "slug": "pickleball-in-2017",
   "title": "Pickleball in 2017",
   "excerpt": "An old pickleball photo made me miss my younger self and think about why I still love to play.",
