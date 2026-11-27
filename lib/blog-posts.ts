@@ -29,6 +29,26 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "80-five-star-reviews-thank-you",
+  "title": "80 Five-Star Reviews. Thank You!",
+  "excerpt": "I’m thrilled you enjoyed The Whistler’s Daughter. Hearing what it inspired you to do has been the best surprise of all.",
+  "date": "November 27, 2026",
+  "category": "Book News",
+  "readTime": "2 min read",
+  "image": "/images/thank-you-55-reviews.jpg",
+  "imageAlt": "The Whistler’s Daughter book cover beside a thank-you celebrating the book’s first 55 five-star reviews.",
+  "imageCaption": "I made this graphic when we hit 55 five-star reviews. We’re at 80 now and getting close to 100!",
+  "imagePortrait": true,
+  "paragraphs": [
+    "I was pretty tickled when *The Whistler’s Daughter* reached 55 five-star reviews. I even made a graphic to thank you. Now there are 80 reviews on Amazon, every one of them five stars, and somehow we’re already getting close to 100. I’m thrilled, a little stunned, and still the person who gets a ridiculous grin every time a new review comes in.",
+    "When someone tells me they enjoyed the book, I’m delighted. When they tell me it made them want to get out and actually do something they’ve been putting off, I’m even happier. And when someone tells me my story inspired them? I’m over the moon. I may have reread a few of those messages. More than once.",
+    "I started trying a new sport every year because I wanted to see what I could still do while living with muscular dystrophy. There was plenty of wobbling, some spectacular falling, and a whole lot of laughing. I’m proud of the book that came out of those years, and it humbles me to hear how people have found something of their own in those stories.",
+    "Thank you for reading, for taking the time to leave a review, and for passing the book along to someone you thought might enjoy it. And if it nudged you to try something new, I’d love to hear what you tried. Extra points if you were terrible at it and had fun anyway.",
+    "With love and a very big grin,",
+    "Kippy"
+  ]
+},
+{
   "slug": "a-little-taller-a-lot-less-graceful",
   "title": "A Little Taller, a Lot Less Graceful",
   "excerpt": "What stilt walking and AcroYoga taught me about friendship, trust, and the joy of looking ridiculous.",
