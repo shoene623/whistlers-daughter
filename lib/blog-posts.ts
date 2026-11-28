@@ -29,6 +29,25 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "what-i-learned-from-being-a-beginner",
+  "title": "What I Learned from Being a Beginner",
+  "excerpt": "For nearly 30 years, I learned a new sport every year. Writing my memoir helped me understand what all those years of starting over gave me.",
+  "date": "November 28, 2026",
+  "category": "Reflections",
+  "readTime": "2 min read",
+  "image": "/images/what-i-learned-from-being-a-beginner.webp",
+  "imageAlt": "Collage of Kippy doing aerial silks, rock climbing, paddleboarding, mountain biking, surfing, and ice climbing. The text reads, ‘For nearly 30 years, I have learned a new sport every year. I thought I was writing a book about sports. I was wrong.’",
+  "imagePortrait": true,
+  "paragraphs": [
+    "When I first started writing *The Whistler's Daughter*, I thought I was writing a book to encourage young women to expand their lives through sports. For nearly 30 years, I've learned a new sport every year, and I wanted to share that adventure.",
+    "But as I wrote, I realized I was wrong. This book isn't really about sports. It's about expansion: expanding beyond diagnosis, age, fear, and the limits we place on ourselves.",
+    "My body has given me plenty of reasons to stop. Along with FSHD, I live with dermatomyositis, Sjögren's syndrome, celiac disease, and vitelliform macular dystrophy. But none of them got to decide the size of my life.",
+    "Every sport taught me something I didn't expect. Standing on a ledge a thousand feet up a rock wall, I learned what it means to be fully present. Stuck in a cave, I learned to soften and breathe. I faced my fear of surfing because loneliness felt heavier than sharks. I hung upside down from aerial silks because a surgeon told me I couldn't. And camping on snow taught me to stay calm.",
+    "How does it help me? Being a beginner over and over kept handing me new rooms full of people I never would have met otherwise. Each one changed how I see things a little, and little by little, they changed me a lot. Writing it all down helped me see what those years really meant: an imperfect life is still a gift. I would rather have been born into this imperfect, complicated life than never have experienced it at all.",
+    "So here's my question for all of you: if you could learn one brand-new skill this year, what would it be? What's actually stopping you, and how might it change you? ❤️"
+  ]
+},
+{
   "slug": "80-five-star-reviews-thank-you",
   "title": "80 Five-Star Reviews. Thank You!",
   "excerpt": "A belated Happy Thanksgiving and a heartfelt thank-you to everyone who’s read The Whistler’s Daughter, shared it, or told me what it inspired them to try.",
