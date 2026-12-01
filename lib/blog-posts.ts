@@ -29,6 +29,22 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "showing-up-for-each-other",
+  "title": "Showing Up for Each Other",
+  "excerpt": "This Thanksgiving, hearing my brother play the drums reminded me how much we can still discover about the people we love.",
+  "date": "November 30, 2026",
+  "category": "Reflections",
+  "readTime": "1 min read",
+  "image": "/images/showing-up-for-each-other.webp",
+  "imageAlt": "Kippy’s brother playing the drums beneath the neon Sky Music Lounge sign.",
+  "paragraphs": [
+    "This Thanksgiving, my kids and I went to hear their uncle, my brother, play the drums. And for a little while that night, he was the guy behind the drums, and we got to see him doing something he loves.",
+    "It made me think about *The Whistler’s Daughter*. For nearly thirty years, I’ve learned a new sport every year. One of my favorite parts was getting to see a side of people I might never have known otherwise. Put someone on a rock wall, on a surfboard, or behind a drum kit, and suddenly you get to meet a different part of them. Even when you’ve known them your whole life.",
+    "I hope my kids keep showing up for moments like that. Go hear your uncle play. Watch your friend do the thing she’s been practicing for months.",
+    "And when there’s something you’ve always wanted to try, give the people who love you a chance to show up for you, too."
+  ]
+},
+{
   "slug": "what-i-learned-from-being-a-beginner",
   "title": "What I Learned from Being a Beginner",
   "excerpt": "For nearly 30 years, I learned a new sport every year. Writing my memoir helped me understand what all those years of starting over gave me.",
