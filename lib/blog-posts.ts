@@ -29,6 +29,24 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "taking-the-whistlers-daughter-to-news4jax",
+  "title": "Taking The Whistler’s Daughter to NEWS4JAX",
+  "excerpt": "After talking with Eden on NEWS4JAX’s River City Live, I kept thinking about what makes trying something new so much fun.",
+  "date": "December 2, 2026",
+  "category": "Reflections",
+  "readTime": "2 min read",
+  "image": "/images/taking-the-whistlers-daughter-to-news4jax.webp",
+  "imageAlt": "Kippy holds The Whistler’s Daughter while talking with Eden on the River City Live set.",
+  "paragraphs": [
+    "I had such a good time talking with Eden on NEWS4JAX’s *River City Live*. After spending so much time writing *The Whistler’s Daughter*, it was a little surreal to be sitting in a TV studio with the book in my hands. Eden, thank you for making it feel like two people sitting down to talk.",
+    "After the interview, I kept thinking about one thing I wish I’d said better. When you try something new, give yourself permission to have no expectations. There’s a quote I love: “Comparison is the thief of joy.”",
+    "It’s so tempting to picture how good you’ll be or to look over at the person who’s been doing it for years. Then day one comes, and of course it looks nothing like the picture you had in your head. You feel lousy, tell yourself, “I can’t do this,” and suddenly you’re ready to quit something you’ve only tried once.",
+    "I’ve learned a new sport every year since I was 37, and I’ve tried more than 40 in all. I was a beginner at every single one. What kept me going was letting go of where I thought I *should* be. If I fell off the surfboard twenty times but stood up once, that was a great day. The only person I compared myself to was who I was yesterday.",
+    "I was already years into that habit when I learned I had the same form of muscular dystrophy as my dad. After my diagnosis, I kept making plans around what I was curious about, even on days when I worried about what my body could do.",
+    "When you drop the expectations, there’s room to laugh at the wipeouts, get to know the people out there with you, and be surprised when you get a little better. That’s where the joy is. And if you’ve been talking about trying something for years, call the friend who might go with you. I’m still glad mine asked me to play tennis."
+  ]
+},
+{
   "slug": "showing-up-for-each-other",
   "title": "Showing Up for Each Other",
   "excerpt": "This Thanksgiving, hearing my brother play the drums reminded me how much we can still discover about the people we love.",
