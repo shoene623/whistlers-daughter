@@ -29,6 +29,26 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "wild-ideas-worth-living-with-shelby-stanger",
+  "title": "My Wild Idea Made It to REI’s Podcast",
+  "excerpt": "I had the best time talking with Shelby Stanger on Wild Ideas Worth Living. My episode comes out in February 2027.",
+  "date": "December 13, 2026",
+  "category": "Book News",
+  "readTime": "2 min read",
+  "image": "/images/wild-ideas-worth-living.webp",
+  "imageAlt": "Kippy Hoene and Shelby Stanger smile during their video call, with surfboards behind Shelby.",
+  "imagePortrait": true,
+  "paragraphs": [
+    "I’m so excited I can finally share this! I sat down with Shelby Stanger for REI Co-op’s *Wild Ideas Worth Living*, and my episode comes out in February 2027!",
+    "Shelby was every bit as kind as I hoped she’d be. She made me feel right at home, and pretty soon I forgot I was doing an interview. I felt like I was talking to someone who understood why a grown woman would keep signing up to be a beginner.",
+    "Shelby created and hosts *Wild Ideas Worth Living* and wrote the bestselling book *Will to Wild*. She’s an award-winning podcast host, journalist, and speaker who also contributes to REI’s *Uncommon Path*. What inspires me most about her is how she talks about adventure. A little adventure can help you get to know yourself, give yourself a second chance, or finally try the thing you’ve been talking about for years.",
+    "My own wild idea started with a tennis lesson at 37. I had such a good time that I decided to learn a new sport every year. Later, when I found out I had muscular dystrophy, I kept going. Those years became *The Whistler’s Daughter*, and I’m still a little amazed that a tennis lesson led to a book and a conversation with Shelby.",
+    "Shelby, thank you for making me feel so welcome and giving me a chance to share my story. I can’t wait for you all to hear it in February!",
+    "You can find *Wild Ideas Worth Living* on Spotify here.",
+    "https://open.spotify.com/show/6hZlFVKrT1tcF4lBoFt07D"
+  ]
+},
+{
   "slug": "taking-the-whistlers-daughter-to-news4jax",
   "title": "Taking The Whistler’s Daughter to NEWS4JAX",
   "excerpt": "After talking with Eden on NEWS4JAX’s River City Live, I kept thinking about what makes trying something new so much fun.",
