@@ -7,10 +7,15 @@ type ChunkedVideoProps = {
   parts?: string[]
   poster?: string
   title: string
+  aspectClassName?: string
+  autoPlay?: boolean
 }
 
-export function ChunkedVideo({ src, parts, poster, title }: ChunkedVideoProps) {
+export function ChunkedVideo({
+  src, parts, poster, title, aspectClassName = "aspect-[9/16]", autoPlay = false,
+}: ChunkedVideoProps) {
   const [videoSrc, setVideoSrc] = useState(src)
+  const [failed, setFailed] = useState(false)
   const [loading, setLoading] = useState(!src && Boolean(parts?.length))
 
   useEffect(() => {
@@ -27,6 +32,8 @@ export function ChunkedVideo({ src, parts, poster, title }: ChunkedVideoProps) {
         if (cancelled) return
         objectUrl = URL.createObjectURL(new Blob(segments, { type: "video/mp4" }))
         setVideoSrc(objectUrl)
+      } catch {
+        if (!cancelled) setFailed(true)
       } finally {
         if (!cancelled) setLoading(false)
       }
@@ -40,10 +47,10 @@ export function ChunkedVideo({ src, parts, poster, title }: ChunkedVideoProps) {
     }
   }, [parts, src])
 
-  if (loading) {
+  if (failed || loading) {
     return (
-      <div className="flex aspect-[9/16] w-full items-center justify-center bg-black px-6 text-center text-sm text-white/80">
-        Loading video…
+      <div role="status" className={`flex ${aspectClassName} w-full items-center justify-center bg-black px-6 text-center text-sm text-white/80`}>
+        {failed ? "This video could not be loaded. Refresh the page to try again." : "Loading video…"}
       </div>
     )
   }
@@ -51,11 +58,12 @@ export function ChunkedVideo({ src, parts, poster, title }: ChunkedVideoProps) {
   return (
     <video
       controls
+      autoPlay={autoPlay}
       playsInline
       preload="metadata"
       poster={poster}
       src={videoSrc}
-      className="aspect-[9/16] h-auto w-full bg-black object-contain"
+      className={`${aspectClassName} h-auto w-full bg-black object-contain`}
       aria-label={title}
     >
       Your browser does not support the video player.

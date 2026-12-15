@@ -7,6 +7,7 @@ import { Menu, X } from "lucide-react"
 const navLinks = [
   { href: "/#book", label: "The Book" },
   { href: "/#adventures", label: "Adventures" },
+  { href: "/videos", label: "Sports Videos" },
   { href: "/#author", label: "The Author" },
   { href: "/blog", label: "Blog" },
   { href: "/#connect", label: "Connect" },
@@ -27,12 +28,12 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-5 md:flex lg:gap-8">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+              className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
             >
               {link.label}
             </Link>
