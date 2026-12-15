@@ -29,6 +29,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "why-did-you-call-the-book-the-whistlers-daughter",
+  "title": "Why Did You Call the Book The Whistler’s Daughter?",
+  "excerpt": "My father tried to teach me to whistle. Years later, I realized what else he’d taught me.",
+  "date": "December 15, 2026",
+  "category": "Reflections",
+  "readTime": "1 min read",
+  "image": "/images/godfrey-padberg-yearbook.png",
+  "imageAlt": "Yearbook entry and portrait of Godfrey P. Padberg.",
+  "imageCaption": "My father, Godfrey P. Padberg.",
+  "paragraphs": [
+    "When I was a child, my father tried to teach me to whistle. I kept trying, but I never could get a whistle out.",
+    "Years later, I learned why puckering my lips had been so difficult. It was likely one of the earliest signs of the muscular dystrophy my father and I both had.",
+    "When I think about those whistling lessons now, I think about what my father taught me without realizing it. There’s value in trying something even if you never get the hang of it. I’ve carried that lesson into every new sport I’ve taken up, especially on the days when I felt like a beginner all over again.",
+    "I inherited his condition, but I also inherited his determination. That’s why I am *The Whistler’s Daughter*."
+  ]
+},
+{
   "slug": "wild-ideas-worth-living-with-shelby-stanger",
   "title": "My Wild Idea Made It to REI’s Podcast",
   "excerpt": "I had the best time talking with Shelby Stanger on Wild Ideas Worth Living. My episode comes out in February 2027.",
