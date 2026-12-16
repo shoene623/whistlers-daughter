@@ -29,6 +29,24 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "yes-thats-me-on-the-wing",
+  "title": "Yes, That’s Me on the Wing",
+  "excerpt": "Wing walking, though. There’s being a beginner, and then there’s being a beginner on the outside of an airplane.",
+  "date": "December 16, 2026",
+  "category": "Adventure",
+  "readTime": "2 min read",
+  "image": "/images/yes-thats-me-on-the-wing.webp",
+  "imageAlt": "Christine Hoene wing walking on a red biplane.",
+  "paragraphs": [
+    "The first thing I notice in this photo is how crooked the horizon looks. The second is that I’m looking at my feet. There’s a whole landscape spread out below me, and apparently what has my full attention is where my shoe goes next. In my defense, I’m on the top wing of a biplane. A little attention to foot placement seems reasonable.",
+    "I’ve learned a new sport every year since I was 37. You’d think that after more than 40 sports, I’d be used to being a beginner. In some ways I am. I know I’ll probably look awkward. I know somebody else will make it look easy. And I know that if I give myself a chance to get past those first awkward moments, I might have more fun than I ever expected.",
+    "Wing walking, though. There’s being a beginner, and then there’s being a beginner on the outside of an airplane.",
+    "I’ve talked a lot about letting go of expectations when you try something new. That’s easier said than done. I like being good at things as much as anybody. But I’ve had some of the best days of my life doing things I was terrible at. If I fell off a surfboard twenty times and stood up once, I went home talking about the one time I stood up.",
+    "There’s a reason those moments belong in the story of *The Whistler’s Daughter*. When I was little, my dad tried to teach me to whistle. I never did get the hang of it. Years later, I learned that the trouble I had puckering my lips was likely an early sign of the muscular dystrophy we both had. What I remember most now is that he kept trying with me. I’ve had plenty of chances to put that lesson to use, though I doubt Dad ever pictured this one.",
+    "My favorite thing about the photo is that I’m bent over, looking right at my feet. If I could pick a picture to show somebody what it looks like to try something you never imagined doing, I’d pick this one. And if you’re wondering whether I finally learned to whistle, the answer is still no."
+  ]
+},
+{
   "slug": "why-did-you-call-the-book-the-whistlers-daughter",
   "title": "Why Did You Call the Book The Whistler’s Daughter?",
   "excerpt": "My father tried to teach me to whistle. Years later, I realized what else he’d taught me.",
