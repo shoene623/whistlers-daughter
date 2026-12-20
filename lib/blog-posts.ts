@@ -29,6 +29,26 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "a-little-favor-to-ask",
+  "title": "A Little Favor to Ask",
+  "excerpt": "If you’ve read The Whistler’s Daughter, I’d be so grateful if you’d take a moment to share your thoughts.",
+  "date": "December 20, 2026",
+  "category": "Book News",
+  "readTime": "43 sec video",
+  "image": "/videos/review-ask/poster.jpg",
+  "imageAlt": "A review of The Whistler’s Daughter, from the video.",
+  "imagePortrait": true,
+  "videoParts": [
+    "/videos/review-ask/part-00",
+    "/videos/review-ask/part-01"
+  ],
+  "videoPoster": "/videos/review-ask/poster.jpg",
+  "paragraphs": [
+    "Thank you to everyone who has read *The Whistler’s Daughter* and taken the time to leave a review. If you’ve read the book and haven’t yet shared your thoughts, an honest review would mean so much to me. Even a few words can help another reader discover the book.",
+    "https://www.amazon.com/s?k=9781963678321"
+  ]
+},
+{
   "slug": "yes-thats-me-on-the-wing",
   "title": "Yes, That’s Me on the Wing",
   "excerpt": "Wing walking, though. There’s being a beginner, and then there’s being a beginner on the outside of an airplane.",
