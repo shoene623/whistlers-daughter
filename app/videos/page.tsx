@@ -9,6 +9,10 @@ export const metadata: Metadata = {
 }
 
 const videos = [
+  { slug: "review-reel", title: "The Whistler’s Daughter — Reader Reviews", partCount: 2 },
+  { slug: "pole-dance", title: "Pole Dancing", partCount: 10 },
+  { slug: "utah-adventure", title: "Utah Adventure", partCount: 6 },
+  { slug: "rei-movie", title: "REI Adventure Reel", partCount: 21 },
   { slug: "always-a-beginner", title: "Always a Beginner", partCount: 2 },
   { slug: "wing-walking", title: "Wing Walking", partCount: 12 },
   { slug: "mountain-biking", title: "Mountain Biking", partCount: 13 },
