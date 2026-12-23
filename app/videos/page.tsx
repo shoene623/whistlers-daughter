@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 }
 
 const videos = [
+  { slug: "lollipop-hoop", title: "Lollipop Hoop", partCount: 17 },
   { slug: "review-reel", title: "The Whistler’s Daughter — Reader Reviews", partCount: 2 },
   { slug: "pole-dance", title: "Pole Dancing", partCount: 10 },
   { slug: "utah-adventure", title: "Utah Adventure", partCount: 6 },
